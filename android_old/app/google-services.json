@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "634628631326",
+    "project_id": "ecomerce-82283",
+    "storage_bucket": "ecomerce-82283.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634628631326:android:6274c5a895eb5cacc7370f",
+        "android_client_info": {
+          "package_name": "com.example.e_comerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGgPKF6UfXWtlCWh2X9330zJrJ9J0OuOw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634628631326:android:d539fa7b65947f4dc7370f",
+        "android_client_info": {
+          "package_name": "com.example.my_portfolio_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGgPKF6UfXWtlCWh2X9330zJrJ9J0OuOw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634628631326:android:dc5b55a912db88f5c7370f",
+        "android_client_info": {
+          "package_name": "com.example.notese_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGgPKF6UfXWtlCWh2X9330zJrJ9J0OuOw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
